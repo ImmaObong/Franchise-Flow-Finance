@@ -107,7 +107,7 @@
       (try! (stx-transfer? royalty-amount franchisee franchisor))
 
       ;; Update ledgers after successful transfer
-      (try! (update-ledgers franchisee amount royalty-amount))
+      (update-ledgers franchisee amount royalty-amount)
 
       ;; Print event log
       (print {
