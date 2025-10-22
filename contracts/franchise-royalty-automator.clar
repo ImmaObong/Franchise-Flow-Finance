@@ -139,7 +139,6 @@
     )
     (map-set total-revenue-deposited franchisee (+ current-total-revenue deposited-amount))
     (map-set total-royalties-paid franchisee (+ current-total-royalty royalty-amount))
-    (ok true)
   )
 )
 
